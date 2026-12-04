@@ -115,7 +115,7 @@ GEM
     prism (2.1.0)
     ptools (1.5.0)
     public_suffix (7.1.0)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-contrib (2.5.0)
       rack (< 4)
     rackup (2.3.1)
@@ -155,7 +155,7 @@ DEPENDENCIES
   middleman-deploy (~> 2.0.0.pre.alpha)
   middleman-syntax (~> 3.6)
   net-ftp
-  rack (~> 3.2.8)
+  rack (~> 3.2.9)
   rack-contrib (~> 2.5)
   redcarpet (~> 3.5)
 
